@@ -19,3 +19,5 @@ $ docker-compose version
 Docker Compose version 2.10.0
 ```
 
+参考：https://gist.github.com/slykar/e92732be9bf81a71e08068245656d70e?permalink_comment_id=4105556#gistcomment-4105556
+
